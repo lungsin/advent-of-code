@@ -1,1 +1,5 @@
 .build
+
+# Jai executables (2026/dayX/dayX)
+/2026/day*/day*
+!/2026/day*/day*.*
